@@ -1,8 +1,8 @@
 {
   "subscribers": 235,
   "subscriberGrowth": 1136.8,
-  "avgViews": 308.7,
-  "avgViewsGrowth": 549.9,
+  "avgViews": 309.0,
+  "avgViewsGrowth": 550.5,
   "avgWatchTimeSec": 440.7,
   "avgWatchTimeGrowth": -11.2,
   "avgRetentionPercent": 21.2,
@@ -12,6 +12,6 @@
   "avgComments": 7.0,
   "avgCommentsGrowth": 133.3,
   "videoCount": 3,
-  "updatedAt": "2026-12-23T15:16:02.443417Z",
+  "updatedAt": "2026-12-24T15:09:06.127183Z",
   "startDate": "2026-01-01"
 }
